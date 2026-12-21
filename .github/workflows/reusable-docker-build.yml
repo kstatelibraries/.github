@@ -112,7 +112,7 @@ jobs:
 
       # https://github.com/docker/setup-qemu-action
       - name: Set up QEMU emulation to build for multiple architectures
-        uses: docker/setup-qemu-action@v4.0.0
+        uses: docker/setup-qemu-action@v4.4.0
 
       # https://github.com/docker/metadata-action
       # Get Metadata for docker_build_deps step below
